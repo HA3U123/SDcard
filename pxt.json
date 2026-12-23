@@ -1,0 +1,39 @@
+{
+    "name": "pxt-microbit-sdcard",
+    "version": "1.0.0",
+    "description": "Расширение для работы с microSD (FAT32 / SDHC) по SPI на BBC micro:bit V2",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "main.ts",
+        "shims.d.ts",
+        "ffconf.h",
+        "ff.h",
+        "ff.c",
+        "diskio.h",
+        "diskio.cpp",
+        "sd.cpp"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "7.0.51",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "enabled": 0
+                }
+            }
+        }
+    }
+}
